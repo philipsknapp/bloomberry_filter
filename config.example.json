@@ -1,0 +1,13 @@
+{
+  "location": {
+    "countries": ["USA", "Canada", "UK"]
+  },
+  "years_of_experience": {
+    "min": 2,
+    "max": 10
+  },
+  "salary_k": {
+    "min": 120,
+    "max": 250
+  }
+}

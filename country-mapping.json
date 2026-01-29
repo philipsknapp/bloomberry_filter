@@ -1,0 +1,122 @@
+{
+  "USA": [
+    "USA - Remote",
+    "USA - ",
+    "US - Remote",
+    "US - ",
+    "United States",
+    "Remote - US",
+    "Remote (United States)",
+    "Remote (US)",
+    "Remote, United States",
+    "Remote, US",
+    "US Remote",
+    "USA Remote",
+    "Remote USA",
+    "Remote US",
+    "United States of America"
+  ],
+  "Canada": [
+    "Canada",
+    "CAN-",
+    "Remote (Canada)",
+    "Remote - Canada",
+    "Remote, Canada"
+  ],
+  "UK": [
+    "United Kingdom",
+    "UK -",
+    "Remote (UK)",
+    "Remote - UK",
+    "Remote, UK"
+  ],
+  "India": [
+    "India",
+    "IN /",
+    "Remote (IN)",
+    "Remote (India)",
+    "India (Remote)"
+  ],
+  "Brazil": [
+    "Brazil",
+    "Brazil (Remote)",
+    "Remote, Brazil"
+  ],
+  "Colombia": [
+    "Colombia",
+    "Remote, Colombia"
+  ],
+  "Germany": [
+    "Germany",
+    "DEU -",
+    "Remote - Germany"
+  ],
+  "Mexico": [
+    "Mexico",
+    "Remote, Mexico"
+  ],
+  "Netherlands": [
+    "Netherlands",
+    "Remote - Netherlands"
+  ],
+  "Poland": [
+    "Poland",
+    "Remote - Poland"
+  ],
+  "Spain": [
+    "Spain",
+    "Remote - Spain"
+  ],
+  "Australia": [
+    "Australia",
+    "Remote - Australia"
+  ],
+  "Ireland": [
+    "Ireland",
+    "Remote - Ireland"
+  ],
+  "Argentina": [
+    "Argentina",
+    "Remote, Argentina"
+  ],
+  "Romania": [
+    "Romania",
+    "Remote - Romania"
+  ],
+  "Portugal": [
+    "Portugal",
+    "Remote - Portugal"
+  ],
+  "Ukraine": [
+    "Ukraine",
+    "Remote Ukraine"
+  ],
+  "Philippines": [
+    "Philippines",
+    "Manila, Philippines"
+  ],
+  "Serbia": [
+    "Serbia",
+    "Belgrade, Serbia"
+  ],
+  "Bulgaria": [
+    "Bulgaria",
+    "Remote - Bulgaria"
+  ],
+  "Turkey": [
+    "Turkey",
+    "Remote - Turkey"
+  ],
+  "Sweden": [
+    "Sweden",
+    "Remote Sweden"
+  ],
+  "Israel": [
+    "Israel",
+    "Remote - Israel"
+  ],
+  "New Zealand": [
+    "New Zealand",
+    "Remote - New Zealand"
+  ]
+}

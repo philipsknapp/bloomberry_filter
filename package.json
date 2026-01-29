@@ -1,0 +1,20 @@
+{
+  "name": "bloomberry-filter",
+  "version": "1.0.0",
+  "description": "Filter Bloomberry job email (.eml) to HTML with only matching jobs",
+  "main": "cli.js",
+  "bin": {
+    "bloomberry-filter": "./cli.js"
+  },
+  "scripts": {
+    "start": "node cli.js",
+    "filter": "node cli.js"
+  },
+  "keywords": ["bloomberry", "email", "jobs", "filter"],
+  "license": "MIT",
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "commander": "^12.0.0",
+    "mailparser": "^3.6.6"
+  }
+}
